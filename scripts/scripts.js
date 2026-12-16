@@ -14,8 +14,7 @@ var json = {
         $('#three'),
         $('#four'),
         $('#five'),
-        $('#six'),
-        $('#seven')
+        $('#six')
     ]
 };
 
